@@ -37,7 +37,7 @@ function start(){
 function finish(){
  if(mode==='done')return;
  setMode('done');$('eyebrow').innerHTML='<span class="line"></span> DE TODO CORAZÓN';
- $('title').innerHTML='¡Feliz<em> Navidad!</em>';$('description').textContent='Pricila, que la vida te sorprenda siempre con cosas bonitas. Que hoy sonrías, que mañana sueñes y que nunca dejes de encontrar magia en lo cotidiano.';
+ $('title').innerHTML='¡Feliz<em> Navidad!</em>';$('description').textContent='Lu, deseo que esta Navidad te abrace con paz, risas y momentos bonitos. Gracias por la luz que traes a mis días. Te quiero mucho.';
  $('progress').hidden=true;$('final-actions').hidden=false;$('stage-status').textContent='UNA ESTRELLA BRILLA PARA TI';$('dedication-label').textContent='ESTA MAGIA ES PARA';$('interaction-hint').textContent='Arrastra para girar · toca una esfera para descubrir un deseo';
 }
 $('start').addEventListener('click',()=>{if(scene)start()});

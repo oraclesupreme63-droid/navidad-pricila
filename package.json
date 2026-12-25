@@ -2,7 +2,7 @@
   "name": "la-fabrica-de-estrellas",
   "version": "2.0.0",
   "private": true,
-  "description": "Experiencia navideña 3D para Pricila",
+  "description": "Experiencia navideña 3D para Lu",
   "type": "module",
   "scripts": {
     "build": "esbuild src/app.js --bundle --minify --format=iife --outfile=app.bundle.js",

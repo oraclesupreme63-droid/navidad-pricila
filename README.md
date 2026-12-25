@@ -1,6 +1,6 @@
-# La Fábrica de Estrellas · Pricila
+# La Fábrica de Estrellas · Lu
 
-Una experiencia navideña 3D, personalizada para Pricila.
+Una experiencia navideña 3D, personalizada para Lu.
 La animación principal dura 24 segundos. El árbol nace de decenas de miles de puntos animados, tiene ramas, una guirnalda de geometría 3D, esferas, luces, regalos, bastones de caramelo y una estrella que da paso a fuegos artificiales. La música es una melodía original sintetizada en tiempo real mediante Web Audio.
 
 ## Abrir el regalo en tu ordenador
@@ -21,7 +21,7 @@ El navegador debe tener JavaScript y WebGL2 habilitados.
 3. Abre **Settings > Pages**, selecciona **Deploy from a branch**, rama **main**, carpeta **/(root)** y guarda.
 4. Espera a que GitHub termine el despliegue y comparte la URL que aparezca en la configuración.
 
-Ejemplo de URL: `https://oraclesupreme63-droid.github.io/navidad-pricila/`.
+URL pública de esta versión: `https://oraclesupreme63-droid.github.io/navidad-pricila/lu/`.
 
 Importante: GitHub Pages normalmente es público; cualquier persona con el enlace puede ver el regalo.
 
