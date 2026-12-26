@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f6d0c7">
+  <meta name="description" content="Una sorpresa de cumpleaños hecha especialmente para Pricila.">
+  <title>Hoy celebramos a Pricila</title>
+  <script src="birthday-router.js"></script>
+  <link rel="icon" href="assets/cake.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="cumpleanos.css">
+  <script src="cumpleanos.js" defer></script>
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="page">
+    <header class="topbar">
+      <span class="brand"><span class="brand-mark" aria-hidden="true">✳</span> UN DÍA PARA TI</span>
+      <span class="date">04 / ENERO</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="birthday-title">
+        <div class="copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> PARA UNA PERSONA MUY ESPECIAL</p>
+          <h1 id="birthday-title">Hoy el mundo<br>celebra que <em>existes.</em></h1>
+          <p class="greeting">¡Feliz cumpleaños, <strong>Pricila</strong>!</p>
+          <p class="intro">Hoy quería regalarte un rincón lleno de color, buenos deseos y una pequeña pausa para recordarte lo mucho que mereces sonreír.</p>
+          <button class="primary" id="open-surprise" type="button">Abrir mi sorpresa <span aria-hidden="true">✦</span></button>
+          <p class="small-note">También puedes tocar la vela y pedir un deseo.</p>
+        </div>
+
+        <div class="art">
+          <span class="sr-only">Pastel de cumpleaños con una vela encendida.</span>
+          <span class="orbit orbit-one" aria-hidden="true"></span>
+          <span class="orbit orbit-two" aria-hidden="true"></span>
+          <span class="doodle doodle-one" aria-hidden="true">✳</span>
+          <span class="doodle doodle-two" aria-hidden="true">✦</span>
+          <span class="doodle doodle-three" aria-hidden="true">✳</span>
+          <span class="balloon balloon-one" aria-hidden="true"></span>
+          <span class="balloon balloon-two" aria-hidden="true"></span>
+          <div class="cake-scene" id="cake-scene" aria-hidden="true">
+            <div class="cake-shadow"></div>
+            <div class="cake-plate"></div>
+            <div class="cake-bottom"><span></span><span></span><span></span></div>
+            <div class="cake-top"><span></span><span></span><span></span></div>
+            <div class="icing"></div>
+            <div class="candle"><i class="flame"></i><i class="wick"></i></div>
+          </div>
+          <button class="candle-hit" id="candle" type="button" aria-label="Apagar la vela y pedir un deseo"></button>
+          <span class="art-caption">UN DESEO PARA PRICILA</span>
+        </div>
+      </section>
+
+      <section class="message" id="message" aria-labelledby="message-title" hidden>
+        <div class="message-heading"><span class="message-spark" aria-hidden="true">✳</span><p>UNA NOTA SOLO PARA TI</p></div>
+        <h2 id="message-title">Que este nuevo capítulo<br><em>sea muy tuyo.</em></h2>
+        <div class="letter">
+          <p>Pricila, hoy no quería que el calendario pasara de largo. Quería hacer un pequeño lugar para celebrar tu risa, tus sueños y la forma en que haces más bonitos los días de quienes tenemos la suerte de conocerte.</p>
+          <p>Deseo que este nuevo año te acerque a lo que amas, te regale aventuras que te emocionen y te dé calma en los momentos en que más la necesites. Que puedas mirar atrás con orgullo y hacia adelante con ilusión.</p>
+          <p>No tienes que hacer nada extraordinario para merecer un día lleno de cariño. Ser tú ya es una razón preciosa para celebrar.</p>
+          <p>Gracias por existir y por dejarme coincidir contigo. Espero que hoy recibas tantas sonrisas como las que provocas.</p>
+          <p class="signature">¡Feliz cumpleaños, Pricila!<br><span>Con mucho cariño, Sebastián.</span></p>
+        </div>
+        <button class="text-button" id="back-to-top" type="button">Volver al pastel</button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Hecho para celebrar lo especial que eres.</span>
+      <button id="enable-notification" type="button" hidden>Recibir un aviso del navegador</button>
+    </footer>
+  </div>
+  <div class="notice" id="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

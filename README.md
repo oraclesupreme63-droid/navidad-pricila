@@ -25,6 +25,12 @@ Ejemplo de URL: `https://oraclesupreme63-droid.github.io/navidad-pricila/`.
 
 Importante: GitHub Pages normalmente es público; cualquier persona con el enlace puede ver el regalo.
 
+## Sorpresa de cumpleaños
+
+El enlace principal comprueba la fecha local del dispositivo. Cada **4 de enero** abre `cumpleanos.html`; al terminar ese día vuelve a la experiencia habitual, incluso si la pestaña permanece abierta. Para revisar la sorpresa antes de la fecha, abre `cumpleanos.html?preview=1`.
+
+La página de cumpleaños muestra un aviso al abrirse. También puede mostrar una notificación del navegador cuando la visitante autorice ese permiso. GitHub Pages no envía SMS por sí mismo; para programar un mensaje de texto hace falta un servicio de envío conectado.
+
 ## Estructura
 
 - `index.html`: contenido, dedicatoria y carta.
