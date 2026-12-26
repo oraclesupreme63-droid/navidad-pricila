@@ -1,0 +1,26 @@
+name: SMS de cumpleaños para Pricila
+
+on:
+  schedule:
+    - cron: '17 9 4 1 *'
+      timezone: America/Mexico_City
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  birthday-sms:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pricila-birthday-sms
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check schedule or send SMS
+        env:
+          SMS_TO: ${{ secrets.PRICILA_SMS_TO }}
+        run: node scripts/send-birthday-sms.mjs
